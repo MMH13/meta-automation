@@ -42646,7 +42646,8 @@
       "message": "Two people at the same weight can have different metabolisms 📏\n\nBody composition, not just the scale number, drives the difference. The scale alone doesn't tell the full story.\n\n💚 Bookmark this scale myth-buster.\n\n💬 Do you track more than just the scale?",
       "video_url": "https://github.com/MMH13/ig-video-assets/releases/download/videos/hd10_d20_1_metabolism_muscle_vs_fat.mp4",
       "when": "2026-11-28T19:00:00+00:00",
-      "status": "pending"
+      "status": "failed",
+      "error": "Graph API 400: Unsupported post request. Object with ID '17841406720438592' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (type=GraphMethodException, code=100, subcode=33)"
     },
     {
       "id": "hd-cadence-hd10_d20_2_blood_sugar_sleep_link-fb",
