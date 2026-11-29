@@ -42730,7 +42730,8 @@
       "message": "Fatigue, cold hands, and hair thinning share a root cause 🥶\n\nThese can all be signs of an underactive thyroid. A simple blood test checks this directly, no need to guess.\n\n💚 Bookmark this and mention it at your next checkup.\n\n💬 Have you experienced any of these symptoms together?",
       "video_url": "https://github.com/MMH13/ig-video-assets/releases/download/videos/hd10_d20_4_thyroid_symptoms_awareness.mp4",
       "when": "2026-11-29T19:00:00+00:00",
-      "status": "pending"
+      "status": "failed",
+      "error": "Graph API 400: Unsupported post request. Object with ID '17841406720438592' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (type=GraphMethodException, code=100, subcode=33)"
     },
     {
       "id": "hd-cadence-hd10_d20_5_hormone_exercise_type_matters-fb",
