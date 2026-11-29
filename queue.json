@@ -42702,7 +42702,8 @@
       "message": "Skipping breakfast doesn't automatically 'break' metabolism 🍳\n\nResearch on meal timing shows mixed results. Total daily intake and quality matter more than the exact schedule.\n\n💚 Bookmark this meal-timing myth-buster.\n\n💬 Do you eat breakfast most days?",
       "video_url": "https://github.com/MMH13/ig-video-assets/releases/download/videos/hd10_d20_3_metabolism_breakfast_myth.mp4",
       "when": "2026-11-29T11:00:00+00:00",
-      "status": "pending"
+      "status": "failed",
+      "error": "Graph API 400: Unsupported post request. Object with ID '17841406720438592' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (type=GraphMethodException, code=100, subcode=33)"
     },
     {
       "id": "hd-cadence-hd10_d20_4_thyroid_symptoms_awareness-fb",
