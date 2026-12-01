@@ -42870,7 +42870,8 @@
       "message": "Alcohol can disrupt hormone systems, even moderately 🍷\n\nIt interferes with sleep hormones first, which cascades into others. Timing and amount both matter more than people realize.\n\n💚 Bookmark this awareness note.\n\n💬 Have you noticed alcohol affecting your sleep or energy?",
       "video_url": "https://github.com/MMH13/ig-video-assets/releases/download/videos/hd10_d20_9_hormone_alcohol_effect.mp4",
       "when": "2026-12-01T11:00:00+00:00",
-      "status": "pending"
+      "status": "failed",
+      "error": "Graph API 400: Unsupported post request. Object with ID '17841406720438592' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (type=GraphMethodException, code=100, subcode=33)"
     },
     {
       "id": "hd-cadence-hd10_d20_10_hormone_consistency_wins-fb",
@@ -42897,7 +42898,8 @@
       "message": "Consistency beats any single hormone 'hack' 🧩\n\nSleep, movement, and steady nutrition form the real foundation. No shortcut replaces these three working together.\n\n💚 Bookmark this foundational reminder.\n\n💬 Which of the three basics do you focus on most?",
       "video_url": "https://github.com/MMH13/ig-video-assets/releases/download/videos/hd10_d20_10_hormone_consistency_wins.mp4",
       "when": "2026-12-01T19:00:00+00:00",
-      "status": "pending"
+      "status": "failed",
+      "error": "Graph API 400: Unsupported post request. Object with ID '17841406720438592' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (type=GraphMethodException, code=100, subcode=33)"
     },
     {
       "id": "hd-cadence-hd10_d21_1_bone_density_peak_age-fb",
