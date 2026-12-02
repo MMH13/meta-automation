@@ -42926,7 +42926,8 @@
       "message": "Your bones peak in your late 20s to early 30s 🦴\n\nWhat you build during that window becomes your buffer for later decades. Weight-bearing exercise helps build it.\n\n💚 Bookmark this and share with someone in their 20s.\n\n💬 Do you do any weight-bearing exercise?",
       "video_url": "https://github.com/MMH13/ig-video-assets/releases/download/videos/hd10_d21_1_bone_density_peak_age.mp4",
       "when": "2026-12-02T03:00:00+00:00",
-      "status": "pending"
+      "status": "failed",
+      "error": "Graph API 400: Unsupported post request. Object with ID '17841406720438592' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (type=GraphMethodException, code=100, subcode=33)"
     },
     {
       "id": "hd-cadence-hd10_d21_2_joint_cracking_myth-fb",
