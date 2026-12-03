@@ -42954,7 +42954,8 @@
       "message": "Knuckle cracking doesn't cause arthritis, myth busted 👐\n\nThat sound is just gas bubbles collapsing in joint fluid. Studies find no real difference in joint health either way.\n\n💚 Bookmark this and share with a worried knuckle-cracker.\n\n💬 Do you crack your knuckles?",
       "video_url": "https://github.com/MMH13/ig-video-assets/releases/download/videos/hd10_d21_2_joint_cracking_myth.mp4",
       "when": "2026-12-02T11:00:00+00:00",
-      "status": "pending"
+      "status": "failed",
+      "error": "Graph API 400: Unsupported post request. Object with ID '17841406720438592' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (type=GraphMethodException, code=100, subcode=33)"
     }
   ]
 }
